@@ -1081,12 +1081,12 @@
     "@babel/helper-plugin-utils" "^7.29.17"
 
 "@babel/plugin-transform-unicode-sets-regex@^7.29.7":
-  version "7.29.7"
-  resolved "https://registry.npmjs.org/@babel/plugin-transform-unicode-sets-regex/-/plugin-transform-unicode-sets-regex-7.29.7.tgz"
-  integrity sha512-BLOhLht9DOJwIxlmp91wHvkXv1lguuHS3/FwUO8HL1H0u8s4hR1gASVFyilu9iGtcTRYqjTZmlsFFeQletntEg==
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-sets-regex/-/plugin-transform-unicode-sets-regex-7.29.17.tgz#ed689c15757e8388d748056b1097e4a5fa81559e"
+  integrity sha512-8dh2fnyWihUCt1FtlzbJ37SzZfkgMfqP2I/3KZbRdbZ03xt/3wwQTT7yNfgieJ3svh2VIGObVWmj7PjltPW+DA==
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^7.29.7"
-    "@babel/helper-plugin-utils" "^7.29.7"
+    "@babel/helper-create-regexp-features-plugin" "^7.29.17"
+    "@babel/helper-plugin-utils" "^7.29.17"
 
 "@babel/preset-env@^7.20.2", "@babel/preset-env@^7.25.9":
   version "7.29.7"
