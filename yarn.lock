@@ -695,6 +695,14 @@
     "@babel/helper-plugin-utils" "^7.29.7"
     "@babel/template" "^7.29.7"
 
+"@babel/plugin-transform-destructuring@^7.29.17":
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-destructuring/-/plugin-transform-destructuring-7.29.17.tgz#ec4b096e2266984564f6f477ab05ae42eae9203b"
+  integrity sha512-iebptXn9fRatXQ/t0TsrZXll2WOqnoGE4NnYmTTOIJ5rto5UQOy/UJ4zfwhk39DwEwl1wWgLd1I183H2SSB3Cw==
+  dependencies:
+    "@babel/helper-plugin-utils" "^7.29.17"
+    "@babel/traverse" "^7.29.17"
+
 "@babel/plugin-transform-destructuring@^7.29.7":
   version "7.29.7"
   resolved "https://registry.npmjs.org/@babel/plugin-transform-destructuring/-/plugin-transform-destructuring-7.29.7.tgz"
@@ -734,12 +742,12 @@
     "@babel/helper-plugin-utils" "^7.29.7"
 
 "@babel/plugin-transform-explicit-resource-management@^7.29.7":
-  version "7.29.7"
-  resolved "https://registry.npmjs.org/@babel/plugin-transform-explicit-resource-management/-/plugin-transform-explicit-resource-management-7.29.7.tgz"
-  integrity sha512-Rstj7coNz8sE+7Ju7ihpHLI564lsK5pUpNNlvptCIC/16E/S5hbl6n3kESPKdNRmqEWlpn5xpS5Q2dvXBsySLw==
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-explicit-resource-management/-/plugin-transform-explicit-resource-management-7.29.17.tgz#d2af63c7ddd212562dc792f37b01d05e5fdb0f61"
+  integrity sha512-kqsd+xyA/2FFhhnJrdoaBCb1dmsPnGA23mD8YV/gUQd1n/4dulxksX32peqne5Yl48ehPofQCYvl7L5aFsFNEA==
   dependencies:
-    "@babel/helper-plugin-utils" "^7.29.7"
-    "@babel/plugin-transform-destructuring" "^7.29.7"
+    "@babel/helper-plugin-utils" "^7.29.17"
+    "@babel/plugin-transform-destructuring" "^7.29.17"
 
 "@babel/plugin-transform-exponentiation-operator@^7.29.7":
   version "7.29.7"
