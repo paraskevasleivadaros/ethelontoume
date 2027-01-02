@@ -338,6 +338,15 @@
     regexpu-core "^6.5.4"
     semver "^6.3.1"
 
+"@babel/helper-create-regexp-features-plugin@^7.29.20":
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/helper-create-regexp-features-plugin/-/helper-create-regexp-features-plugin-7.29.20.tgz#0cf15eba71cd470df7611df888ac6ec6c488894a"
+  integrity sha512-VV8kHpBHYpG7NivtWcr5dOz9QwBjWACcxYV0/LWP56PMU3TWl2w2h121ExKnEHKQuA5mov5cuEWlYOg1tEC9Aw==
+  dependencies:
+    "@babel/helper-annotate-as-pure" "^7.29.17"
+    regexpu-core "^6.5.4"
+    semver "^6.3.1"
+
 "@babel/helper-define-polyfill-provider@^0.6.5", "@babel/helper-define-polyfill-provider@^0.6.8":
   version "0.6.8"
   resolved "https://registry.npmjs.org/@babel/helper-define-polyfill-provider/-/helper-define-polyfill-provider-0.6.8.tgz"
@@ -993,11 +1002,11 @@
     "@babel/traverse" "^7.29.20"
 
 "@babel/plugin-transform-regexp-modifiers@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regexp-modifiers/-/plugin-transform-regexp-modifiers-7.29.17.tgz#00d9a3d9b9fad09668026111db52e92cc7906cf0"
-  integrity sha512-mPG8dYn4XF4s2UJjGiAJxUI0YhYRaE9W9OsX9YTSZXFymRaSiC3xOSkITw66ImmP+cam5qYa/W85MNDT4M+iPA==
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regexp-modifiers/-/plugin-transform-regexp-modifiers-7.29.20.tgz#c47ef40300e861c4a0d65a699b56b1a3fe4b281b"
+  integrity sha512-FwsjcZsaVgwVVLyetX26KngMTjyLvArd8xIAihs7dv3KIVFDRgzdbZe8p9MnrXYmUYPqG5T6LnGgq8hdiZKZmQ==
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^7.29.17"
+    "@babel/helper-create-regexp-features-plugin" "^7.29.20"
     "@babel/helper-plugin-utils" "^7.29.17"
 
 "@babel/plugin-transform-reserved-words@^7.29.17":
